@@ -2,8 +2,6 @@
 
 Windows desktop downloader for yurigarden.moe, rewritten in Rust (`eframe`/`egui`).
 
-Replaces the old Python/Playwright version in `python_legacy/`. Instead of bundling Node.js and Chromium, it talks directly to an already-installed Chrome, Edge, or Brave binary over CDP.
-
 ## What it does
 
 - Looks up comic info and chapter list from a URL or comic ID
