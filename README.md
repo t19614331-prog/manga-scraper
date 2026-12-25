@@ -32,3 +32,6 @@ Run the `.exe`, paste a comic link (e.g. `https://yurigarden.moe/comic/67`), cli
 
 - `src/` - Rust source
 - `Cargo.toml` / `Cargo.lock` - dependencies and release config
+
+
+Note: cho anh Linh, mong anh sẽ nhanh vá để em patch tiếp code, cùng nhau phát triển website, thân.
